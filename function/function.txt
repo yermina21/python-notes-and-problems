@@ -1,0 +1,75 @@
+https://cs50.harvard.edu/python/notes/0/
+
+# CS50P Lecture 0 Short Notes
+
+## Creating Code
+- Python files end with `.py`
+- Run using:
+  python hello.py
+
+## Functions
+- Functions perform actions.
+- Example:
+  print("hello")
+
+## Bugs
+- Errors in code are called bugs.
+
+## Variables
+- Store values.
+- Example:
+  name = "David"
+
+## Input
+- Get user data:
+  name = input("Name: ")
+
+## Comments
+- Notes in code:
+  # This is a comment
+
+## Pseudocode
+- Plan code steps before programming.
+
+## Strings
+- Text values.
+- Example:
+  "hello"
+
+## f-strings
+- Format output:
+  print(f"hello, {name}")
+
+## String Methods
+- strip() removes spaces
+- title() capitalizes words
+
+## Integers
+- Whole numbers:
+  int()
+
+## Floats
+- Decimal numbers:
+  float()
+
+## Rounding
+- round(number, digits)
+
+## Functions with def
+- Create custom functions:
+  def hello():
+      print("hello")
+
+## Parameters
+- Pass values into functions.
+
+## Default Parameters
+- Example:
+  def hello(to="world")
+
+## Main Function
+- Organizes program flow.
+
+## Return Values
+- Functions can send values back:
+  return x * x
